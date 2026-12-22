@@ -1,0 +1,6 @@
+{
+  "name": "StudyPulse",
+  "description": "AI-powered study companion for students to resolve doubts and take daily practice tests on what they learn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

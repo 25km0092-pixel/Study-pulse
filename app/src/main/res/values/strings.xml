@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">StudyPulse</string>
+
+    <!-- Lock Screen -->
+    <string name="lock_title">Your Quiet Study Desk</string>
+    <string name="lock_subtitle">Enter your study password to unlock your notes, doubts, and daily tests.</string>
+    <string name="lock_password_label">Study Password</string>
+    <string name="lock_unlock_button">Unlock Study Space</string>
+    <string name="lock_error_empty">Please enter your password.</string>
+    <string name="lock_error_wrong">Incorrect password. Please try again.</string>
+    <string name="lock_show_password">Show password</string>
+    <string name="lock_hide_password">Hide password</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_doubts">Doubts</string>
+    <string name="nav_tests">Daily Test</string>
+
+    <!-- Sample AI Notice -->
+    <string name="ai_sample_banner_title">Sample AI Mode</string>
+    <string name="ai_sample_banner_body">Live Gemini tutoring &amp; quiz generation require Firebase setup. Showing clearly labeled sample responses for now.</string>
+
+    <!-- Home / Today -->
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_hero_kicker">DAILY PRACTICE</string>
+    <string name="home_hero_title_ready">Ready for today\'s quiz?</string>
+    <string name="home_hero_title_done">Daily test completed</string>
+    <string name="home_hero_cta_start">Start Daily Test</string>
+    <string name="home_hero_cta_retake">Practice Again</string>
+    <string name="home_stat_topics">Topics</string>
+    <string name="home_stat_doubts">Doubts</string>
+    <string name="home_stat_avg_score">Avg Score</string>
+    <string name="home_recent_title">What You Studied</string>
+    <string name="home_log_topic">Log Topic</string>
+    <string name="home_empty_title">Start your study log</string>
+    <string name="home_empty_body">Add what you learned today so your daily tests match your exact classes and notes.</string>
+
+    <!-- Subjects -->
+    <string name="subjects_title">Subjects &amp; Notes</string>
+    <string name="subjects_search_hint">Search topics or notes…</string>
+    <string name="subjects_add_topic">Add Topic</string>
+    <string name="subjects_empty_title">No topics logged yet</string>
+    <string name="subjects_empty_body">Pick a starter subject below or tap Add Topic to save what you learned.</string>
+    <string name="subjects_quiz_me">Quiz Me</string>
+    <string name="subjects_ask_doubt">Ask Doubt</string>
+
+    <!-- Doubts -->
+    <string name="doubts_title">Doubt Solver</string>
+    <string name="doubts_input_hint">Ask a question or paste a problem…</string>
+    <string name="doubts_send">Send doubt</string>
+    <string name="doubts_attach_photo">Attach photo</string>
+    <string name="doubts_clear_thread">Clear chat</string>
+    <string name="doubts_empty_title">Stuck on something?</string>
+    <string name="doubts_empty_body">Ask any study doubt below or attach a photo of your notes for a step-by-step walkthrough.</string>
+
+    <!-- Daily Test -->
+    <string name="tests_title">Daily Test</string>
+    <string name="tests_subtitle">Reinforce what you studied today with active recall.</string>
+    <string name="tests_generate_button">Generate Test</string>
+    <string name="tests_history_title">Recent Test History</string>
+    <string name="tests_history_empty">No completed tests yet. Generate your first daily test above!</string>
+    <string name="tests_next_question">Next Question</string>
+    <string name="tests_finish_test">See Results</string>
+    <string name="tests_retry_weak">Retry Missed</string>
+    <string name="tests_done">Back to Tests</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Study Settings</string>
+    <string name="settings_lock_now">Lock StudyPulse Now</string>
+    <string name="settings_change_password">Change Study Password</string>
+    <string name="settings_daily_goal">Daily Question Goal</string>
+    <string name="settings_clear_data">Reset All Study Data</string>
+    <string name="settings_ai_status">AI Tutoring Backend</string>
+</resources>
